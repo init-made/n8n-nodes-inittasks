@@ -1,0 +1,58 @@
+{
+    "name": "n8n-nodes-inittasks",
+    "version": "0.1.0",
+    "description": "n8n nodes for init.Tasks: add and change to-dos, notes and inbox items, and start workflows when they change.",
+    "license": "MIT",
+    "homepage": "https://devs.inittasks.com/n8n",
+    "keywords": [
+        "n8n-community-node-package",
+        "n8n",
+        "inittasks",
+        "init.Tasks",
+        "tasks",
+        "todo"
+    ],
+    "author": {
+        "name": "Vladyslav Glogus",
+        "email": "hello@initmade.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/init-made/n8n-nodes-inittasks.git"
+    },
+    "scripts": {
+        "build": "n8n-node build",
+        "build:watch": "tsc --watch",
+        "dev": "n8n-node dev",
+        "lint": "n8n-node lint",
+        "lint:fix": "n8n-node lint --fix",
+        "release": "n8n-node release",
+        "prepublishOnly": "n8n-node prerelease"
+    },
+    "files": [
+        "dist",
+        "!dist/**/*.tsbuildinfo",
+        "!dist/**/*.map"
+    ],
+    "n8n": {
+        "n8nNodesApiVersion": 1,
+        "strict": true,
+        "credentials": [
+            "dist/credentials/InitTasksApi.credentials.js"
+        ],
+        "nodes": [
+            "dist/nodes/InitTasks/InitTasks.node.js",
+            "dist/nodes/InitTasksTrigger/InitTasksTrigger.node.js"
+        ]
+    },
+    "devDependencies": {
+        "@n8n/node-cli": "*",
+        "eslint": "9.32.0",
+        "prettier": "3.6.2",
+        "release-it": "^21.1.0",
+        "typescript": "5.9.2"
+    },
+    "peerDependencies": {
+        "n8n-workflow": "*"
+    }
+}

@@ -1,0 +1,5 @@
+# Changelog
+
+## 0.1.0
+
+- First version: the init.Tasks node (tasks, inbox items, notes, projects and areas, search) and the init.Tasks Trigger (webhook events, signature check, reads the changed object).
