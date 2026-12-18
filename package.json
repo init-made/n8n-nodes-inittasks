@@ -1,6 +1,6 @@
 {
     "name": "n8n-nodes-inittasks",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "n8n nodes for init.Tasks: add and change to-dos, notes and inbox items, and start workflows when they change.",
     "license": "MIT",
     "homepage": "https://devs.inittasks.com/n8n",

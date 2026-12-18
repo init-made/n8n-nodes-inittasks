@@ -11,6 +11,8 @@ n8n nodes for [init.Tasks](https://inittasks.com), the task and notes app.
 
 Follow the [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n docs. In n8n, open **Settings → Community nodes → Install** and enter `n8n-nodes-inittasks`.
 
+Until n8n has verified this node, a self-hosted n8n installs it only when `N8N_UNVERIFIED_PACKAGES_ENABLED=true` is set in its environment. Once it is verified, it also appears in the nodes panel on n8n Cloud.
+
 ## Credentials
 
 The nodes sign in with a personal API key.
